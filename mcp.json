@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "calorie-api": {
+      "url": "https://calorieapiadmin.com/mcp/",
+      "headers": {
+        "X-API-Key": "${BUSYBODY_API_KEY}"
+      }
+    }
+  }
+}
