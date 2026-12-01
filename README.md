@@ -1,12 +1,14 @@
-# BusyBody MCP — nutrition tools for Claude Code and Cursor
+# Calorie MCP: calorie and macro lookup for Claude Code and Cursor
 
-A hosted [Model Context Protocol](https://modelcontextprotocol.io) server that gives an
-AI assistant a real food database. The assistant searches the catalog, scales a portion,
-totals a recipe, reads a barcode or estimates a photo, and writes its answer from what the
-tools returned instead of from what the model remembers.
+Calorie MCP is a hosted [Model Context Protocol](https://modelcontextprotocol.io) server from
+[Calorie API](https://calorieapi.com) that gives an AI assistant a real food database of
+6.8M+ foods. The assistant searches the catalog, scales a portion, totals a recipe, reads a
+barcode or estimates a photo, and writes its answer from what the tools returned instead of
+from what the model remembers.
 
-- Product page: <https://calorieapi.io/mcp>
-- Pricing and the 7-day trial: <https://calorieapi.io/mcp/pricing>
+- Product page: [Calorie MCP server for Claude and Cursor](https://calorieapi.com/mcp)
+- Pricing and the 7-day trial: [Calorie MCP pricing](https://calorieapi.com/mcp/pricing) ($29 a month or $228 a year)
+- Setup docs: [Connect a calorie MCP server](https://calorieapi.com/docs/mcp)
 - Server URL: `https://calorieapiadmin.com/mcp/`
 
 There is no code to install. The server is hosted; this repository holds the connect
@@ -119,8 +121,8 @@ Per person, not per service.
 | Foods per search | 10 | 25 |
 | Photo estimates | 10 total | 150 per month, 20 per day |
 
-The trial is 7 days and requires a card. Current pricing is on
-<https://calorieapi.io/mcp/pricing>.
+The trial is 7 days and requires a card. After that it is $29 a month or $228 a year.
+Current pricing is on [Calorie MCP pricing](https://calorieapi.com/mcp/pricing).
 
 ## Not included
 
@@ -134,7 +136,7 @@ still manage your own subscription and keys.
 
 **Personal use only.** A commercial usage header on an MCP key is rejected. An application,
 site or service that puts this data in front of other people needs a REST plan and a
-commercial licence — see <https://calorieapi.io/pricing>.
+commercial licence — see [Calorie API pricing](https://calorieapi.com/pricing).
 
 **Not medical advice.** The macro-target tool is a formula, not a measurement. If you have a
 diagnosed condition, a therapeutic diet, an eating-disorder history, or you are pregnant or
