@@ -1,4 +1,4 @@
-# Calorie MCP: calorie and macro lookup for Claude Code and Cursor
+# Calorie MCP: calorie tracker MCP server for Claude Code and Cursor
 
 Calorie MCP is a hosted [Model Context Protocol](https://modelcontextprotocol.io) server from
 [Calorie API](https://calorieapi.com) that gives an AI assistant a real food database of
@@ -6,7 +6,12 @@ Calorie MCP is a hosted [Model Context Protocol](https://modelcontextprotocol.io
 barcode or estimates a photo, and writes its answer from what the tools returned instead of
 from what the model remembers.
 
-- Product page: [Calorie MCP server for Claude and Cursor](https://calorieapi.com/mcp)
+**Use it as a calorie tracker.** Tell Claude Code or Cursor what you ate and ask it to keep
+the log in a file in your project, like `food-log.md`. Each entry is a catalog lookup scaled
+to your grams, and the assistant adds up the day or the week from that file. The log stays
+with you; the server does not store it. See [Track calories with a food log](#track-calories-with-a-food-log).
+
+- Product page: [Calorie tracker MCP server for Claude and Cursor](https://calorieapi.com/mcp)
 - Pricing and the 7-day trial: [Calorie MCP pricing](https://calorieapi.com/mcp/pricing) ($29 a month or $228 a year)
 - Setup docs: [Connect a calorie MCP server](https://calorieapi.com/docs/mcp)
 - Server URL: `https://calorieapiadmin.com/mcp/`
@@ -81,6 +86,22 @@ Full set in [`PROMPTS.md`](PROMPTS.md). The short version:
 Log this and give me the totals: 220 g plain skyr, 60 g dry oats, one medium banana.
 Search the catalog for each item, tell me the gram weight you assumed for the banana,
 and scale each one with the portion tool.
+```
+
+### Track calories with a food log
+
+```
+Keep my food log in food-log.md. One line per item: date, meal, food, grams, kcal,
+protein, carbs, fat. Search the catalog for every item and scale it with the portion
+tool. Never estimate from memory.
+
+Lunch today: 150 g chicken breast and 200 g cooked rice.
+```
+
+Later in the day or week:
+
+```
+From food-log.md, give me today's totals and my average calories for the last 7 days.
 ```
 
 **Scale a portion**
